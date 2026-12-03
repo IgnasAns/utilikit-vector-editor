@@ -82,7 +82,7 @@ pub(crate) fn check(app: &mut VectorcraftApp) -> Result<Value, String> {
                 // One notice is enough: a second Check while it is open shows nothing new.
                 if !h.is_open::<HostedAlert>() {
                     h.open(HostedAlert::new(Alert::new(
-                        tl!("VectorCraft Updates").to_string(),
+                        tl!("UtiliKit Vector Editor Updates").to_string(),
                         tl!("VectorCraft Nightly's updates come from ArtCraft Launcher.").to_string(),
                     )));
                 }
@@ -98,7 +98,7 @@ pub(crate) fn check(app: &mut VectorcraftApp) -> Result<Value, String> {
     #[cfg(target_arch = "wasm32")]
     dialogs.with(|h| {
         h.open(HostedAlert::new(Alert::new(
-            tl!("VectorCraft Updates").to_string(),
+            tl!("UtiliKit Vector Editor Updates").to_string(),
             tl!("Update check is not supported in the web browser.").to_string(),
         )));
     });

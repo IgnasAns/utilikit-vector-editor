@@ -23,11 +23,11 @@ use crate::i18n::LangExt as _;
 use crate::{UiState, VectorcraftApp};
 
 /// The application's name in the application menu and in the layout's own rows.
-pub(crate) const APP_NAME: &str = "VectorCraft";
+pub(crate) const APP_NAME: &str = "UtiliKit Vector Editor";
 
 /// The English labels of the rows a Mac layout writes itself, which the catalogs translate.
 pub(crate) const MAC_LABELS: &[&str] =
-    &["Settings", "Appearance", "Services", "Hide VectorCraft", "Hide Others", "Show All", "Minimize", "Zoom", "Bring All to Front"];
+    &["Settings", "Appearance", "Services", "Hide UtiliKit Vector Editor", "Hide Others", "Show All", "Minimize", "Zoom", "Bring All to Front"];
 
 /// The tooltip of a row that is not built yet.
 const TODO_TOOLTIP: &str = "Coming soon — tracked in the parity plan";
@@ -76,7 +76,7 @@ pub(crate) fn home_showing(app: &VectorcraftApp) -> bool {
 }
 
 /// A label the layout writes itself, in the UI language: `{app}` is filled in before the lookup
-/// because the catalog's rows read `Hide VectorCraft`, and the layout fills it in only afterwards.
+/// because the catalog's rows read `Hide UtiliKit Vector Editor`, and the layout fills it in only afterwards.
 pub(crate) fn translate_label(english: &'static str) -> String {
     let source = english.replace("{app}", APP_NAME);
     crate::i18n::tr(crate::i18n::current(), &source).to_owned()
@@ -200,7 +200,7 @@ pub(crate) fn gate_lets(app: &VectorcraftApp, command: &CommandRef) -> bool {
 
 fn role(title: &str) -> MenuRole {
     match title {
-        "VectorCraft" => MenuRole::App,
+        APP_NAME => MenuRole::App,
         "File" => MenuRole::File,
         "Edit" => MenuRole::Edit,
         "Window" => MenuRole::Window,

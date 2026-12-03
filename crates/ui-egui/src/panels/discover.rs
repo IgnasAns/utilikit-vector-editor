@@ -135,8 +135,8 @@ fn command_hits(app: &VectorcraftApp) -> Vec<(HelpEntry, Hit)> {
     let mut hits = Vec::new();
     for entry in menus::menu_entries(app) {
         let Some(id) = entry.command else { continue };
-        // The menu bar in the window has no VectorCraft menu; only the native macOS bar shows it.
-        if !cfg!(target_os = "macos") && entry.path.first().is_some_and(|title| title == "VectorCraft") {
+        // The menu bar in the window has no application menu; only the native macOS bar shows it.
+        if !cfg!(target_os = "macos") && entry.path.first().is_some_and(|title| title == crate::menus::model::APP_NAME) {
             continue;
         }
         let label = menus::shown_label(app, &id, &entry.params, &entry.label);

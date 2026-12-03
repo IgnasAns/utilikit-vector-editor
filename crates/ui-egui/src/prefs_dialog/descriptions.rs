@@ -20,7 +20,7 @@ pub(crate) const DESCRIPTIONS: &[(&str, &str)] = &[
     ("showExternalScriptWarning", "Shows a warning before a script you choose runs."),
     (
         "runStartupScripts",
-        "Runs the scripts in the Startup Scripts folder when VectorCraft starts and before each script from File › Scripts; not in Safe Mode.",
+        "Runs the scripts in the Startup Scripts folder when UtiliKit Vector Editor starts and before each script from File › Scripts; not in Safe Mode.",
     ),
     ("antiAliasedArtwork", "Smooths the edges of artwork on the canvas."),
     (
@@ -181,7 +181,7 @@ pub(crate) const DESCRIPTIONS: &[(&str, &str)] = &[
     ("guideStyle", "Draws guides as solid lines or as dots, including the guides already in the document."),
     (
         "lockGuidesByDefault",
-        "With this on, guides are locked when VectorCraft starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.",
+        "With this on, guides are locked when UtiliKit Vector Editor starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.",
     ),
     (
         "cmdRulerDragArtboardGuides",
@@ -252,8 +252,8 @@ pub(crate) const DESCRIPTIONS: &[(&str, &str)] = &[
         "pluginInstructionBudget",
         "The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.",
     ),
-    ("scratchPrimary", "The first scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet."),
-    ("scratchSecondary", "The second scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet."),
+    ("scratchPrimary", "The first scratch disk choice: Startup, None or a folder path; UtiliKit Vector Editor stores it but does not use scratch disks yet."),
+    ("scratchSecondary", "The second scratch disk choice: Startup, None or a folder path; UtiliKit Vector Editor stores it but does not use scratch disks yet."),
     // User Interface
     ("uiBrightness", "How light or dark the interface is."),
     ("uiColorScheme", "The set of colors the interface is drawn in."),
@@ -274,14 +274,14 @@ pub(crate) const DESCRIPTIONS: &[(&str, &str)] = &[
     ("largeTabs", "Makes the document tabs taller and their names larger."),
     (
         "systemTitleBar",
-        "From the next start, the system draws the window's title bar where VectorCraft would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.",
+        "From the next start, the system draws the window's title bar where UtiliKit Vector Editor would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.",
     ),
     (
         "appTitleBar",
-        "From the next start, VectorCraft draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.",
+        "From the next start, UtiliKit Vector Editor draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.",
     ),
     ("uiScaling", "Makes the interface larger or smaller; art on the canvas keeps its size at the same zoom."),
-    ("scaleCursorWithUi", "The tool pointers VectorCraft draws grow and shrink with UI Scaling; off, they keep their size."),
+    ("scaleCursorWithUi", "The tool pointers UtiliKit Vector Editor draws grow and shrink with UI Scaling; off, they keep their size."),
     ("interfaceLanguage", "The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one."),
     // Performance
     ("gpuPerformance", "Animated Zoom works only while this is on; off, Animated Zoom is dimmed and zooming does not animate."),
@@ -307,7 +307,7 @@ pub(crate) const DESCRIPTIONS: &[(&str, &str)] = &[
     ),
     (
         "renderThreads",
-        "How many worker threads draw the artwork; -1 uses one fewer than the cores VectorCraft may use, at most 8, and 0 uses none. The web version always uses none.",
+        "How many worker threads draw the artwork; -1 uses one fewer than the cores UtiliKit Vector Editor may use, at most 8, and 0 uses none. The web version always uses none.",
     ),
     (
         "linuxDisplayServer",
@@ -330,12 +330,12 @@ pub(crate) const DESCRIPTIONS: &[(&str, &str)] = &[
     ("autosaveInterval", "How many minutes pass between recovery copies while Automatically Save Recovery Data is on."),
     (
         "recoveryFolder",
-        "On the desktop, the folder recovery copies are kept in; leave it blank for VectorCraft's own folder. The web version keeps them in the browser.",
+        "On the desktop, the folder recovery copies are kept in; leave it blank for UtiliKit Vector Editor's own folder. The web version keeps them in the browser.",
     ),
     ("recoveryOffForComplex", "No timed recovery copies are made of documents with more than 20,000 objects."),
     (
         "recentFilesCount",
-        "Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and VectorCraft still remembers up to 30.",
+        "Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and UtiliKit Vector Editor still remembers up to 30.",
     ),
     (
         "lowResProxyEps",
@@ -376,10 +376,10 @@ pub(crate) const DESCRIPTIONS: &[(&str, &str)] = &[
         "Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.",
     ),
     ("copyAsPdf", "On Windows and macOS, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet."),
-    ("copyAicb", "VectorCraft stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet."),
+    ("copyAicb", "UtiliKit Vector Editor stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet."),
     (
         "aicbMode",
-        "Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; VectorCraft stores the choice but does not use it yet.",
+        "Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; UtiliKit Vector Editor stores the choice but does not use it yet.",
     ),
     (
         "pasteTextFormatting",
